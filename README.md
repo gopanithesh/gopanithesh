@@ -7,7 +7,7 @@ Software & Python Engineer building backend systems, AI tooling, and developer i
 - **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** — Contributing to Python agent harness, sandbox tooling, and state persistence ([fork](https://github.com/gopanithesh/pydantic-ai))
 
 ### Core Stack
-`Python` · `pytest` · `Ruff` · `Git`
+`Python` · `FastAPI` · `LLM Agents` · `MCP` · `RAG` · `pytest` · `Ruff` · `Git`
 
 ### Connect
 - **Email:** [nithesh.techie@gmail.com](mailto:nithesh.techie@gmail.com)
